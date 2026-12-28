@@ -1,0 +1,7 @@
+# Windows build files and binaries
+*.obj
+*.exe
+
+#linux build files and binaries
+*.o
+linux_kvm
